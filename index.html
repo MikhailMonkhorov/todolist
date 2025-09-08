@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>День JS33 </title>
+    <link rel="stylesheet" href="JS33CSS.css">
+    <style>
+        body{
+            background-color: aquamarine;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .dela{
+            width: 300px;
+            margin: 5px;
+
+        }
+    </style>
+    <meta name="description" content="Описание страницы">
+</head>
+    
+<body>
+    <div  style="border: 2px solid black;  text-align: center; margin-top: 100px; margin-left: auto; margin-right: auto; width: 500px"><header><h1 >TODO LIST</h1></header>
+        <div><h3>Добавьте список дел:</h3></div>
+        <div><input id="addinp" style="font-size: 30px; " type="text" class="form-control" value=""><button style="font-size: 30px; margin: 20px;" id="addbut"><img src="img/добавить.webp" width="20px"></button></div>
+        <div style="display: flex; flex-direction: column; align-items: safe center;" id="main">
+            <div class="dela" id="child1"><p class="redact"><input type="checkbox" value="checkbox" name="checkbox">Сходить в магазин</p><p>(Купить все для супа)</p><button class="butdel"><img src="img/мусор.jpg" width="20px"></button><button class="butredact"><img src="img/редактировать.webp" width="20px"></button></div>
+            <div class="dela" id="child2"><p class="redact"><input type="checkbox" value="checkbox" name="checkbox">Выгулять собаку </p><p>(Утром и вечером)</p><button class="butdel"><img src="img/мусор.jpg" width="20px"></button><button class="butredact"><img src="img/редактировать.webp" width="20px"></button></div>
+            <div class="dela" id="child3"><p class="redact"><input type="checkbox" value="checkbox" name="checkbox">Забрать ребенка из школы</p><p>(И немного погулять с ним)</p><button class="butdel"><img src="img/мусор.jpg" width="20px"></button><button class="butredact"><img src="img/редактировать.webp" width="20px"></button></div>
+            <div class="dela" id="child4"><p class="redact"><input type="checkbox" value="checkbox" name="checkbox">Приготовить ужин</p><p>(Сегодня сделать борщ)</p><button class="butdel"><img src="img/мусор.jpg" width="20px"></button><button class="butredact"><img src="img/редактировать.webp" width="20px"></button></div>
+            <div class="dela" id="child5"><p class="redact"><input type="checkbox" value="checkbox" name="checkbox">Постирать</p><p>(Только белые)</p><button class="butdel"><img src="img/мусор.jpg" width="20px"></button><button class="butredact"><img src="img/редактировать.webp" width="20px"></button></div>
+        </div>
+    </div>
+</body>
+
+<script src="JS33/JS33.js"></script>
+
+</html>
